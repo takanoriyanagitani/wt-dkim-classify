@@ -1,0 +1,10 @@
+DkimClass DEFINITIONS ::=
+BEGIN
+
+  DkimKind ::= CHOICE {
+    neutral [0] IMPLICIT NULL,
+    pass [1] IMPLICIT NULL,
+    fail [2] IMPLICIT NULL
+  }
+
+END
